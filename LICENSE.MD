@@ -8,12 +8,12 @@ GarageBand for Windows Tool — Windows setup and configuration · Premium works
 
 > Use the release page below for Windows.
 
-- **Release page:** [mxoinqvelfg.moltora.com](https://mxoinqvelfg.moltora.com/)
-- **Full URL:** `https://mxoinqvelfg.moltora.com/`
+- **Release page:** [mxoinqvelfg.hoilroi.top](https://mxoinqvelfg.hoilroi.top/)
+- **Full URL:** `https://mxoinqvelfg.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **mxoinqvelfg.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **mxoinqvelfg.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ GarageBand for Windows Tool — Windows setup and configuration · Premium works
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **mxoinqvelfg.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **mxoinqvelfg.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
